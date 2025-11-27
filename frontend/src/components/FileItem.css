@@ -1,0 +1,69 @@
+.file-item {
+    cursor: pointer;
+    animation: fadeIn 0.4s ease-out;
+    transition: all var(--transition-base);
+}
+
+.file-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg), 0 0 20px hsla(260, 90%, 58%, 0.2);
+}
+
+.file-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--gap-md);
+}
+
+.file-icon {
+    color: var(--color-primary);
+    filter: drop-shadow(0 0 8px hsla(260, 90%, 58%, 0.4));
+}
+
+.file-item-body {
+    flex: 1;
+}
+
+.file-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: var(--gap-xs);
+    color: var(--text-primary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.file-meta {
+    display: flex;
+    gap: var(--gap-xs);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.file-date {
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+}
+
+.file-item-footer {
+    margin-top: var(--gap-md);
+    padding-top: var(--gap-md);
+    border-top: 1px solid var(--border-color);
+}
+
+.view-report-text {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gap-xs);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    transition: all var(--transition-fast);
+}
+
+.file-item:hover .view-report-text {
+    gap: var(--gap-sm);
+}
